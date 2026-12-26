@@ -68,18 +68,38 @@
             font-size: 16px;
             font-weight: 400;
             color: #FFFFFF;
+            text-decoration: none;
         }
 
         .news>div {
-            background-color:#F5F5F5;
+            background-color: #F5F5F5;
             margin: 20px;
+        }
+
+        footer {
+            background-color: #333333;
+            color: aliceblue;
+        }
+
+        footer span {
+            font-weight: 400;
+            font-size: 14px;
+        }
+
+        header button {
+            font-size: 16px;
+            font-weight: 400;
+            color: #607CE6;
+            background-color: transparent;
+            appearance: none;
+            border: none;
         }
     </style>
 </head>
 
 <body>
     <header>
-        <img src="logo.jpg" alt="">
+        <img src="logo-violet.svg" alt="">
         <div class="contact-links">
             <span>По вопросам и предложениям</span>
             <a href="mailto:support@example.com">Написать в поддержку</a>
@@ -97,8 +117,10 @@
                 <a href="">География поставок</a>
                 <a href="">Контакты</a>
             </nav>
-            <img src="Vector.jpg" alt="">
-            <button>Перезвоните мне</button>
+            <button>
+                <img src="call-icon.svg" alt="">
+                ПЕРЕЗВОНИТЕ МНЕ
+            </button>
         </div>
     </header>
     <main>
@@ -171,7 +193,7 @@
         <section>
             <h2>Новости</h2>
             <div class="news">
-                <div style="background-color: #F5F5F5;">
+                <div>
                     <img src="gay.jpg" alt="">
                     <p>НПП «ПИОНЕР» подтвердило свои компетенции в области консультирования и изготовления…</p>
                     <div>
@@ -179,7 +201,7 @@
                         <span>20.07.2020</span>
                     </div>
                 </div>
-                <div style="background-color: #F5F5F5;">
+                <div>
                     <img src="shurup.jpg" alt="">
                     <p>Поздравляем коллектив регионального представительства «ПИОНЕР» с праздником!</p>
                     <div>
@@ -187,7 +209,7 @@
                         <span>18.07.2020</span>
                     </div>
                 </div>
-                <div style="background-color: #F5F5F5;">
+                <div>
                     <img src="ded.jpg" alt="">
                     <p>Перенос сроков проведения запланированных работ в 2020 году</p>
                     <div>
@@ -199,8 +221,8 @@
             </div>
         </section>
     </main>
-    <footer style="background-color: #333333; color: aliceblue;">
-        <img src="logo2.jpg" alt="">
+    <footer>
+        <img src="logo.svg" alt="">
         <div class="chto-to">
             <div>
                 <a href="">Главная</a>
@@ -220,7 +242,7 @@
                 <a href="">Политика конфиденциальности</a>
             </div>
         </div>
-        <span style="font-weight: 400; font-size: 14px;">1994-2020 ООО "ПИОНЕР"</span>
+        <span>1994-2020 ООО "ПИОНЕР"</span>
     </footer>
 </body>
 
